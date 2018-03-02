@@ -1,1 +1,1 @@
-Welcome to the labWiki wiki!
+Welcome to the lab wiki!
